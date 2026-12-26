@@ -80,6 +80,7 @@ figure img{width:100%;height:100%;object-fit:cover}figcaption{font-size:16px;col
 .strong>*{min-height:clamp(250px,21vw,310px)}.strong h3{font-size:clamp(28px,2.5vw,37px)}.strong p,.tile>div>p{line-height:1.8}.strong p{font-size:18px}
 .fleet svg{display:block;width:100%;height:auto;margin-bottom:18px}.fleet{--m:min(74vw,300px)}
 .crew{margin:0 0 clamp(26px,3vw,44px)}.crew img{display:block;width:100%;height:auto;clip-path:polygon(0 9%,49% .4%,50% 0,51% .4%,100% 9%,100% 100%,0 100%)}.crew figcaption{margin-top:8px}
+.cols.brand>*{background:#fff;color:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:18px;text-align:center}.cols.brand img{width:auto;height:clamp(110px,11vw,160px);max-width:100%;object-fit:contain;margin:auto}.cols.brand p{margin:0}
 .gap{height:clamp(30px,3.6vw,54px)}
 .sys p{max-width:42em;margin:-12px 0 clamp(22px,2.4vw,34px);font-size:clamp(18px,1.5vw,21px);line-height:1.85}.sys dl{background:#fff;border-start-start-radius:clamp(44px,4vw,60px);padding:clamp(28px,2.6vw,40px) clamp(24px,2vw,32px)}
 .photos video{display:block;width:auto;height:clamp(430px,46vw,620px);max-width:84vw;object-fit:cover;background:var(--navy);clip-path:polygon(0 8%,48.5% .4%,50% 0,51.5% .4%,100% 8%,100% 100%,0 100%)}
