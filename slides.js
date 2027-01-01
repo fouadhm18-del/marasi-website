@@ -3,12 +3,12 @@ var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 [].forEach.call(document.querySelectorAll('.rail'),function(t,order){
 var n=t.children.length;if(n<2)return;
 var step=+t.getAttribute('data-ms')||4500,i=0,hold=false,seen=false,timer,deb,first=t.children[0],own=[].slice.call(t.children);
-function off(e){return (first.offsetLeft+first.offsetWidth)-(e.offsetLeft+e.offsetWidth)}
+var ltr=getComputedStyle(t).direction==='ltr';function off(e){return ltr?e.offsetLeft-first.offsetLeft:(first.offsetLeft+first.offsetWidth)-(e.offsetLeft+e.offsetWidth)}
 function clone(before){var f=document.createDocumentFragment();own.forEach(function(e){var c=e.cloneNode(true);c.setAttribute('aria-hidden','true');
 [].forEach.call(c.matches('a')?[c]:c.querySelectorAll('a'),function(a){a.tabIndex=-1});f.appendChild(c)});t.insertBefore(f,before||null)}
 clone(first);first=t.children[0];
 do{clone()}while(t.children.length<n*9&&t.scrollWidth-t.clientWidth<off(t.children[2*n])+4);
-function go(k,smooth){t.scrollTo({left:-off(t.children[k]),behavior:smooth?'smooth':'instant'})}
+function go(k,smooth){t.scrollTo({left:(ltr?1:-1)*off(t.children[k]),behavior:smooth?'smooth':'instant'})}
 i=n;go(n,false);
 function plan(ms){clearTimeout(timer);if(calm||hold||!seen||document.hidden)return;timer=setTimeout(function(){go(i+1,true)},ms||step)}
 t.addEventListener('scroll',function(){clearTimeout(timer);clearTimeout(deb);deb=setTimeout(function(){
