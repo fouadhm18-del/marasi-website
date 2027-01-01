@@ -92,7 +92,7 @@ figure img{width:100%;height:100%;object-fit:cover}figcaption{font-size:16px;col
 html,body{overflow-x:clip}
 .n1{--n:1}.n2{--n:2}.n3{--n:3}.n4{--n:4}
 
-.lang{display:inline-flex;border:1px solid currentColor;border-radius:12px;overflow:hidden;font-weight:700;font-size:16px;line-height:1.4;flex:none}.lang>*{display:grid;place-items:center;min-width:46px;min-height:40px;padding:4px 12px;text-decoration:none}.lang [aria-current]{background:var(--gold);color:var(--navy)}.lang a:focus-visible{outline-offset:-4px}@media(hover:hover){.lang a:hover{text-decoration:underline;text-decoration-thickness:2px}}
+.lang{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;line-height:1.4;text-decoration:none;white-space:nowrap;flex:none}.lang svg{width:22px;height:22px;color:var(--gold);flex:none}@media(hover:hover){.lang:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px}}
 .top nav a,.cover nav a{white-space:nowrap}.top .side{display:flex;align-items:center;gap:clamp(14px,3vw,40px)}.cover .langrow{display:flex;justify-content:flex-end;padding-top:18px}.cover .langrow+h1{padding-top:clamp(8px,1.5vw,20px)}
 @media(max-width:350px){.top nav{display:none}}
 [lang=en] body{line-height:1.65}[lang=en] .btn svg{transform:scaleX(-1)}[lang=en] .stage p{line-height:1.6}[lang=en] .about,[lang=en] .intro{line-height:1.7}[lang=en] .think>*{line-height:1.5}[lang=en] .sub h1{line-height:1.15;max-width:14em}[lang=en] h2,[lang=en] .cols h3,[lang=en] .acts b{line-height:1.25}
